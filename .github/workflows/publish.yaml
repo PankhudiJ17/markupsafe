@@ -61,8 +61,8 @@ jobs:
           #CIBW_BEFORE_BUILD: "pip install uv"
           # For workflow_dispatch, only build the new Python version.
           CIBW_BUILD: ${{ inputs.python && format('{0}-*', inputs.python) || null }}
-          CIBW_ARCHS: ppc64le
-          CIBW_BEFORE_BUILD: "python -m pip install --upgrade pip && pip install uv"
+          #CIBW_ARCHS: ppc64le
+          #CIBW_BEFORE_BUILD: "python -m pip install --upgrade pip && pip install uv"
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
